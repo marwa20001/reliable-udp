@@ -47,7 +47,7 @@ python -m rudp myfile.bin --mode sr --window 16 --loss 0.1 --corrupt 0.02 --jitt
 What this shows:
 
 * Pipelining matters most: with a 10 ms round trip, Stop-and-Wait reaches about 1 Mbit/s, while an 8-packet window reaches about 6.5 Mbit/s on a clean channel.
-* On an in-order channel, Go-Back-N was slightly *faster* than Selective Repeat despite resending more: its cumulative ACKs survive lost ACKs (at 1% loss, every lost packet in these runs was an ACK, and Go-Back-N needed no retransmission at all), and resending the window refills the pipe quickly.
+* On an in-order channel, Go-Back-N was slightly *faster* than Selective Repeat despite resending more. With cumulative ACKs a lost ACK costs nothing, because the next ACK covers it, whereas Selective Repeat must resend any packet whose own ACK was lost; and resending the window refills the pipe quickly.
 * Reordering breaks Go-Back-N: its receiver throws away every packet that arrives early, so even with no loss it resent 158 packets for a 43-packet file and fell below Stop-and-Wait. Selective Repeat buffers early packets and is barely affected.
 * Larger windows keep raising goodput until the window covers the bandwidth-delay product of the path.
 
