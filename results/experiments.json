@@ -1,0 +1,215 @@
+{
+  "file_bytes": 60000,
+  "packets": 43,
+  "one_way_delay_ms": 5,
+  "timeout_ms": 50,
+  "seeds": 3,
+  "loss_sweep": {
+    "jitter_0ms": {
+      "0.0": {
+        "stop_and_wait": {
+          "goodput_kbps": 1029,
+          "retransmissions": 0,
+          "efficiency": 1.0
+        },
+        "gbn_w8": {
+          "goodput_kbps": 6476,
+          "retransmissions": 0,
+          "efficiency": 1.0
+        },
+        "sr_w8": {
+          "goodput_kbps": 6492,
+          "retransmissions": 0,
+          "efficiency": 1.0
+        }
+      },
+      "0.01": {
+        "stop_and_wait": {
+          "goodput_kbps": 962,
+          "retransmissions": 0.7,
+          "efficiency": 0.985
+        },
+        "gbn_w8": {
+          "goodput_kbps": 6436,
+          "retransmissions": 0,
+          "efficiency": 1.0
+        },
+        "sr_w8": {
+          "goodput_kbps": 4861,
+          "retransmissions": 0.7,
+          "efficiency": 0.985
+        }
+      },
+      "0.05": {
+        "stop_and_wait": {
+          "goodput_kbps": 602,
+          "retransmissions": 6.7,
+          "efficiency": 0.867
+        },
+        "gbn_w8": {
+          "goodput_kbps": 2387,
+          "retransmissions": 21.7,
+          "efficiency": 0.668
+        },
+        "sr_w8": {
+          "goodput_kbps": 2124,
+          "retransmissions": 6.7,
+          "efficiency": 0.867
+        }
+      },
+      "0.1": {
+        "stop_and_wait": {
+          "goodput_kbps": 440,
+          "retransmissions": 13,
+          "efficiency": 0.772
+        },
+        "gbn_w8": {
+          "goodput_kbps": 1812,
+          "retransmissions": 37.7,
+          "efficiency": 0.564
+        },
+        "sr_w8": {
+          "goodput_kbps": 1322,
+          "retransmissions": 13,
+          "efficiency": 0.772
+        }
+      },
+      "0.2": {
+        "stop_and_wait": {
+          "goodput_kbps": 259,
+          "retransmissions": 26.7,
+          "efficiency": 0.621
+        },
+        "gbn_w8": {
+          "goodput_kbps": 894,
+          "retransmissions": 70.7,
+          "efficiency": 0.391
+        },
+        "sr_w8": {
+          "goodput_kbps": 754,
+          "retransmissions": 26.7,
+          "efficiency": 0.621
+        }
+      }
+    },
+    "jitter_2ms": {
+      "0.0": {
+        "stop_and_wait": {
+          "goodput_kbps": 868,
+          "retransmissions": 0,
+          "efficiency": 1.0
+        },
+        "gbn_w8": {
+          "goodput_kbps": 423,
+          "retransmissions": 157.7,
+          "efficiency": 0.214
+        },
+        "sr_w8": {
+          "goodput_kbps": 5429,
+          "retransmissions": 0,
+          "efficiency": 1.0
+        }
+      },
+      "0.01": {
+        "stop_and_wait": {
+          "goodput_kbps": 820,
+          "retransmissions": 0.7,
+          "efficiency": 0.985
+        },
+        "gbn_w8": {
+          "goodput_kbps": 411,
+          "retransmissions": 161.7,
+          "efficiency": 0.211
+        },
+        "sr_w8": {
+          "goodput_kbps": 4219,
+          "retransmissions": 0.7,
+          "efficiency": 0.985
+        }
+      },
+      "0.05": {
+        "stop_and_wait": {
+          "goodput_kbps": 538,
+          "retransmissions": 6.7,
+          "efficiency": 0.867
+        },
+        "gbn_w8": {
+          "goodput_kbps": 364,
+          "retransmissions": 188.7,
+          "efficiency": 0.186
+        },
+        "sr_w8": {
+          "goodput_kbps": 1990,
+          "retransmissions": 6.7,
+          "efficiency": 0.867
+        }
+      },
+      "0.1": {
+        "stop_and_wait": {
+          "goodput_kbps": 407,
+          "retransmissions": 13,
+          "efficiency": 0.772
+        },
+        "gbn_w8": {
+          "goodput_kbps": 320,
+          "retransmissions": 212,
+          "efficiency": 0.169
+        },
+        "sr_w8": {
+          "goodput_kbps": 1397,
+          "retransmissions": 13,
+          "efficiency": 0.772
+        }
+      },
+      "0.2": {
+        "stop_and_wait": {
+          "goodput_kbps": 247,
+          "retransmissions": 26.7,
+          "efficiency": 0.621
+        },
+        "gbn_w8": {
+          "goodput_kbps": 287,
+          "retransmissions": 240.3,
+          "efficiency": 0.153
+        },
+        "sr_w8": {
+          "goodput_kbps": 757,
+          "retransmissions": 26.7,
+          "efficiency": 0.621
+        }
+      }
+    }
+  },
+  "window_sweep_sr_5pct_loss": {
+    "1": {
+      "goodput_kbps": 600,
+      "retransmissions": 6.7,
+      "efficiency": 0.867
+    },
+    "2": {
+      "goodput_kbps": 944,
+      "retransmissions": 6.7,
+      "efficiency": 0.867
+    },
+    "4": {
+      "goodput_kbps": 1330,
+      "retransmissions": 6.7,
+      "efficiency": 0.867
+    },
+    "8": {
+      "goodput_kbps": 2124,
+      "retransmissions": 6.7,
+      "efficiency": 0.867
+    },
+    "16": {
+      "goodput_kbps": 2842,
+      "retransmissions": 6.7,
+      "efficiency": 0.867
+    },
+    "32": {
+      "goodput_kbps": 3565,
+      "retransmissions": 6.7,
+      "efficiency": 0.867
+    }
+  }
+}
